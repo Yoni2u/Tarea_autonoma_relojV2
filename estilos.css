@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.titulo{
+    text-align: center;
+    font-family: 'Lato', sans-serif;
+    font-size: 2.5em;
+    margin-top: 20px;
+    color: #fff;
+    text-shadow: 2px 2px 4px #000;
+}
+
+body {
+    background: url(fondo.jpg) #000;
+    background-size: cover;
+    color:#fff;
+    font-size: 16px;
+}
+
+.contenedor{
+    width: 90%;
+    max-width: 1000px;
+    margin:auto;
+}
+
+.widget{
+    text-align: center;
+    margin-top: 2em;
+    margin:32px;
+}
+
+.widget p {
+    display: inline-block;
+    line-height: 1em;
+}
+
+.fecha {
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+    font-size: 1.5em;
+    margin-bottom: 0.3125rem;
+    background: rgba(0, 0, 0, 0.5);
+    padding:  20px;
+    width: 100%;
+
+}
+.reloj {
+    font-family: 'Lato', sans-serif;
+    font-size: 4em;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    width: 100%;
+}
+
+.fecha, .reloj {
+    width: fit-content;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.reloj .caja-segundos {
+    display: inline-block;
+}
+
+.reloj .segundos,
+.reloj .ampm {
+    font-size: 2rem;
+    display: block;
+}
+
+
